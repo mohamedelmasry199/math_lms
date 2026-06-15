@@ -1,0 +1,2 @@
+- [Orval mutation hook pattern](orval-mutation-patterns.md) — mutation hooks with path params take them in `.mutate()` not at hook init
+- [Generated hook call signatures](generated-hook-signatures.md) — list hooks take params as first arg directly; BulkAttendanceInput shape quirks
